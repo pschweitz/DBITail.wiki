@@ -1,6 +1,6 @@
 Welcome to the dbi Tail wiki!
 
-## The colorized log viewer for Windows Mac and Linux
+### The colorized log viewer for Windows Mac and Linux
 
 > Real-time log viewer, simultaneously for multiple files
 > Color configuration with pattern matching
