@@ -1,14 +1,17 @@
 Welcome to the dbi Tail wiki!
 
-### The colorized log viewer for Windows Mac and Linux
+### The colorized log viewer with SSH connection for Windows Mac and Linux
 
-* > Real-time log viewer, simultaneously for multiple files
-* > Color configuration with pattern matching
-* > File list organization 
-* > Start / Pause / Stop controls
-* > Multi-charset automatic support
-* > Save of read logs content
-* > Offline reading of saved contents
-* > Search / highlighting in content 
+> Real-time log viewer, simultaneously for multiple files
+> SSH integration for remote tail
+> Color configuration with pattern matching
+> Color templates management
+> File list organization
+> Start / Pause / Stop controls
+> Multi-charset automatic support
+> Save of read logs content
+> Offline reading of saved contents
+> Search / highlighting in content
+> Multi-platform (Windows, Linux, Mac)
 
 ![](https://github.com/pschweitz/DBITail/blob/master/src/tail.png)
