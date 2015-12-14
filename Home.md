@@ -1,6 +1,6 @@
 Welcome to the dbi Tail wiki!
 
-### The colorized log viewer with SSH connection for Windows Mac and Linux
+### The colorized log viewer with remote tail over SSH support for Windows Mac and Linux
 
 * > Real-time log viewer, simultaneously for multiple files
 * > SSH integration for remote tail
