@@ -1,1 +1,1 @@
-color tail log viewer windows linux java
+color tail log viewer windows linux java free
